@@ -49,7 +49,7 @@ body {
   font-weight: 600; font-size: 15px; letter-spacing: -0.01em;
 }
 .brand-mark {
-  width: 26px; height: 26px; border-radius: 7px;
+  width: 36px; height: 36px; border-radius: 9px;
   overflow: hidden; flex-shrink: 0;
   background: var(--ink);
 }

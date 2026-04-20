@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import Link from "next/link";
 
 const objects = [
   { name: "WH-1000XM6",    brand: "Sony",      cat: "3C Device", price: "$420",     img: "/uploads/item-01.png",           imgStyle: { width: "170px", height: "auto" } },
@@ -165,11 +166,10 @@ export default function Home() {
       {/* FOOTER */}
       <footer>
         <div className="foot-inner">
-          <div>© 2026 MyThings — A quiet place for what you own.</div>
+          <div>© 2026 MyThings — Everything Matters.</div>
           <div className="links">
-            <a href="#">Privacy</a>
-            <a href="#">Press kit</a>
-            <a href="#">hello@mythings.app</a>
+            <Link href="/privacy">Privacy</Link>
+            <Link href="/terms">Terms of Use</Link>
           </div>
         </div>
       </footer>
