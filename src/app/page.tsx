@@ -160,7 +160,7 @@ export default function Home() {
           </a>
         </div>
 
-        <div className="req" style={{ marginTop: "20px" }}>requires ios 17 · 18 mb · free</div>
+        <div className="req" style={{ marginTop: "20px" }}>free</div>
       </section>
 
       {/* FOOTER */}
